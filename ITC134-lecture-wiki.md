@@ -12,7 +12,7 @@ Network: NIC (wireless), Bluetooth
     
 Resources (cpu/mem/disk)
     
-Abstractions (containers, zones, virtual machines, Java): way of running other OSs in your OS, seperately.
+Abstractions (containers, zones, virtual machines, Java): way of running other OSs in your OS, separately.
     
 
 /home/me -OSX, iOS, android, linux
